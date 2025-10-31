@@ -109,6 +109,20 @@ main {
   }
 }
 
+// Mobile menu overlay fix - semi-transparent background
+.navbar-collapse {
+  @media (max-width: 991px) {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: rgba(15, 23, 42, 0.98);
+    padding: 1rem;
+    border-radius: 0 0 $border-radius-lg $border-radius-lg;
+    box-shadow: $box-shadow-lg;
+  }
+}
+
 // ============================================
 // Buttons
 // ============================================
@@ -232,7 +246,12 @@ main {
     color: $vault-gray-300 !important;
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     color: $vault-white;
   }
 }
@@ -246,7 +265,12 @@ main {
     color: $vault-gray-300 !important;
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     color: $vault-white;
   }
 }
@@ -622,7 +646,11 @@ footer {
   }
 
   thead {
-    background: linear-gradient(135deg, $vault-dark 0%, $vault-primary-dark 100%) !important;
+    background: linear-gradient(
+      135deg,
+      $vault-dark 0%,
+      $vault-primary-dark 100%
+    ) !important;
 
     tr {
       background: transparent !important;
